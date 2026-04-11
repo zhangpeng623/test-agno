@@ -8,7 +8,7 @@ agent = Agent(
     model=OpenAILike(
         id="deepseek-ai/DeepSeek-V3.2",
         base_url="https://api.siliconflow.cn/v1",
-        api_key="sk-dlxdhtagfkifhmycuxaetbiubgmgzsptkrmhhciqpffpnsti"
+        api_key="api_key"
         ),
     instructions="Write a report on the topic. Output only the report.",
     markdown=True,
